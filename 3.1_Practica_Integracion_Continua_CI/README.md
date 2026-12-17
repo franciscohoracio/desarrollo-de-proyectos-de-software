@@ -134,7 +134,7 @@ Comprender, implementar y experimentar de primera mano los fundamentos de la **I
 Abre tu terminal en la carpeta de la práctica:
 
 ```bash
-cd /Users/framos/DevOps/desarrollo-AGO-DIC-2026/3.1_Practica_Integracion_Continua_CI
+cd /Users/framos/DevOps/desarrollo-de-proyectos-de-software/3.1_Practica_Integracion_Continua_CI
 ```
 
 Crea tu entorno virtual e instala las dependencias:

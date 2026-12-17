@@ -149,7 +149,7 @@ docker compose version
 
 ### Paso 1: Ubicarse en la carpeta de la práctica
 ```bash
-cd /Users/framos/DevOps/desarrollo-AGO-DIC-2026/2.3_Practica_Interfaces_y_APIs
+cd /Users/framos/DevOps/desarrollo-de-proyectos-de-software/2.3_Practica_Interfaces_y_APIs
 ```
 
 ### Paso 2: Construir y Levantar los 4 Microservicios
